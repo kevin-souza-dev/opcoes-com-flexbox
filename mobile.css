@@ -1,0 +1,15 @@
+@charset "UTF-8";
+
+header, header>nav{
+    flex-flow: column nowrap;
+}
+header>nav>a{
+    width: 85%;
+    
+}
+header>nav{
+    align-items: center;
+}
+header>h1{
+    flex-basis: 50px;
+}
